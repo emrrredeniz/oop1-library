@@ -1,0 +1,2 @@
+Effective Java|Joshua Bloch|Programming|Best practices for Java|2018|java,oop|4.9|ID001
+Clean Code|Robert C. Martin|Programming|Writing clean code|2008|clean,code|4.8|ID002
